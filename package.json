@@ -2,10 +2,10 @@
   "name": "cognifyz-fullstack-project",
   "version": "1.0.0",
   "description": "",
-  "main": "Task-1 HTML/FORM/server.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node \"Task-1 HTML/FORM/server.js\"",
-    "dev": "nodemon \"Task-1 HTML/FORM/server.js\""
+    "start": "node server.js",
+    "dev": "nodemon server.js"
   },
   "repository": {
     "type": "git",
@@ -14,7 +14,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Gitabhycode/cognifyz-fullstack-project/issues"
   },
