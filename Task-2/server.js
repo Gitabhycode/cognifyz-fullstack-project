@@ -3,7 +3,7 @@ const path = require("path");
 
 
 const app = express();
-const PORT = 9001;
+const PORT = process.env.PORT || 9001;
 
 
 
@@ -16,7 +16,7 @@ app.use(express.static(path.join(__dirname, "public")));
 
 // EJS configuration
 app.set("view engine", "ejs");
-app.set("views", path.join(__dirname, "views"));
+app.set("views", path.join(__dirname, "public", "views"));
 
 
 // Display contact form
