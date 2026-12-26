@@ -41,9 +41,9 @@ form.addEventListener("submit", function (event) {
     }
 
     // Subject validation
-    if (subject.length < 3) {
-        document.getElementById("subjectError").textContent =
-            "Subject must contain at least 3 Characters.";
+    if (this.role.length < 3) {
+        document.getElementById("roletError").textContent =
+            "Enter Valid Role";
         isValid = false;
     }
 
