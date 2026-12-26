@@ -8,11 +8,13 @@
 </head>
 <body>
 
-    <div class="succsess-container">
+    <div class="container success-container">
         <h1>Submission Successful!</h1>
         <p>Thank you, <strong><%= name %></strong>.</p>
         <p>Your contact form has been submitted successfully.</p>
-                    <button type="/">Go Back </button>
+        <form action="/" method="get" class="success-back-form">
+            <button class="success-back-button" type="submit">Go Back</button>
+        </form>
     </div>
 
 </body>

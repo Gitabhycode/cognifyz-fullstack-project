@@ -22,8 +22,23 @@ body {
     border-radius: 12px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
-.succsess-container .h1{
-    color: rgb(0, 255, 0);
+.success-container h1 {
+    color: #15803d;
+}
+
+.success-back-form {
+    text-align: center;
+}
+
+.success-back-button {
+    width: auto;
+    padding: 7px 12px;
+    background: #dc2626;
+    font-size: 13px;
+}
+
+.success-back-button:hover {
+    background: #b91c1c;
 }
 
 h1 {
