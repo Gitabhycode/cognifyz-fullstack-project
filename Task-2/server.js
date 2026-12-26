@@ -28,10 +28,11 @@ app.get("/", (req, res) => {
 
 // Handle form submission
 app.post("/submit", (req, res) => {
-    const { name, email, phone, subject, message } = req.body;
+    const { name, email, phone, role, subject, message } = req.body;
+    const submissionRole = role || subject;
 
     // Server-side validation
-    if (!name || !email || !phone || !subject || !message) {
+    if (!name || !email || !phone || !submissionRole || !message) {
         return res.status(400).send("All fields are required.");
     }
 
@@ -51,8 +52,8 @@ app.post("/submit", (req, res) => {
         return res.status(400).send("Invalid phone number.");
     }
 
-    if (subject.trim().length < 3) {
-        return res.status(400).send("Subject must contain at least 3 characters.");
+    if (submissionRole.trim().length < 3) {
+        return res.status(400).send("Role must contain at least 3 characters.");
     }
 
     if (message.trim().length < 10) {
@@ -65,7 +66,7 @@ app.post("/submit", (req, res) => {
         name: name.trim(),
         email: email.trim(),
         phone: phone.trim(),
-        subject: subject.trim(),
+        role: submissionRole.trim(),
         message: message.trim(),
         submittedAt: new Date()
     };

@@ -7,7 +7,7 @@ form.addEventListener("submit", function (event) {
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
     const phone = document.getElementById("phone").value.trim();
-    const subject = document.getElementById("subject").value.trim();
+    const role = document.getElementById("role").value.trim();
     const message = document.getElementById("message").value.trim();
 
     // Clear previous error messages
@@ -40,10 +40,10 @@ form.addEventListener("submit", function (event) {
         isValid = false;
     }
 
-    // Subject validation
-    if (this.role.length < 3) {
+    // Role validation
+    if (role.length < 3) {
         document.getElementById("roletError").textContent =
-            "Enter Valid Role";
+            "Enter a valid role.";
         isValid = false;
     }
 
