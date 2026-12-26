@@ -22,10 +22,13 @@ body {
     border-radius: 12px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
+.succsess-container .h1{
+    color: rgb(0, 255, 0);
+}
 
 h1 {
     text-align: center;
-    color: #07bf13;
+    color: #000000;
     margin-bottom: 10px;
 }
 
