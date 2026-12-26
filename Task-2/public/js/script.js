@@ -18,7 +18,7 @@ form.addEventListener("submit", function (event) {
     // Name validation
     if (name.length < 3) {
         document.getElementById("nameError").textContent =
-            "Name must contain at least 3 characters.";
+            "Name must contain at Least 3 Characters.";
         isValid = false;
     }
 

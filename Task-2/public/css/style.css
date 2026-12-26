@@ -38,7 +38,7 @@ body {
 }
 
 .success-back-button:hover {
-    background: #b91c1c;
+    background: #b11919;
 }
 
 h1 {
@@ -49,14 +49,14 @@ h1 {
 
 p {
     text-align: center;
-    color: #9aa6b7;
+    color: #6a6f76;
     margin-bottom: 25px;
 }
 
 label {
     display: block;
     margin-bottom: 8px;
-    color: #334155;
+    color: #2f3c4e;
     font-weight: bold;
 }
 
