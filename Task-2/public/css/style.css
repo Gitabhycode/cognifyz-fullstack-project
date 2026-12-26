@@ -14,10 +14,11 @@ body {
 }
 
 .container {
+    color: rgb(47, 255, 113);
     width: 90%;
     max-width: 500px;
     padding: 30px;
-    background: white;
+    background: rgb(9, 242, 102);
     border-radius: 12px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
