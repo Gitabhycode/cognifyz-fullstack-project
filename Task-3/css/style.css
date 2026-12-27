@@ -1,0 +1,33 @@
+
+
+
+
+
+
+
+
+
+
+/* Navbar Section  */
+
+.custom-navbar {
+    background-color: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #1e293b;
+}
+
+.navbar-brand {
+    color: #38bdf8 !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #000000 !important;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
