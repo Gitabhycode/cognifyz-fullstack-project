@@ -153,7 +153,7 @@
 
 /* About   Section  */
 
-.about-section {
+.container-about {
     background: #111827;
 }
 
@@ -178,17 +178,16 @@
     transition: all 0.4s ease;
 }
 
-.skill-card h4 {
+.skill-card h3 {
     color: #38bdf8;
     margin-bottom: 20px;
 }
-
 .skill-card p {
     color: #cbd5e1;
 }
 
 .skill-card:hover {
     transform: translateY(-10px);
-    border-color: #07a3e5;
+    border-color: #38bdf8;
     box-shadow: 0 15px 35px rgba(56, 189, 248, 0.1);
 }
