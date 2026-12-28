@@ -150,3 +150,14 @@
     color: #0f172a;
     transform: translateY(-4px);
 }
+
+/* About   Section  */
+
+.about-section {
+    background: #111827;
+}
+
+.about-section p {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+}
