@@ -161,3 +161,34 @@
     color: #cbd5e1;
     font-size: 1.05rem;
 }
+
+
+/* Skill  Section  */
+
+.skills-section {
+    background: #0f172a;
+}
+
+.skill-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    height: 100%;
+    transition: all 0.4s ease;
+}
+
+.skill-card h4 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.skill-card p {
+    color: #cbd5e1;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    border-color: #07a3e5;
+    box-shadow: 0 15px 35px rgba(56, 189, 248, 0.1);
+}
