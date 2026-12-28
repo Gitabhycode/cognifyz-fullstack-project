@@ -191,3 +191,43 @@
     border-color: #38bdf8;
     box-shadow: 0 15px 35px rgba(56, 189, 248, 0.1);
 }
+
+/* project secrion */
+
+.projects-section {
+    background: #111827;
+}
+
+.project-card {
+    background: #1e293b;
+    border-radius: 15px;
+    padding: 30px;
+    height: 100%;
+    border: 1px solid #334155;
+    transition: all 0.4s ease;
+}
+
+.project-card h4 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    border-color: #38bdf8;
+}
+
+.project-tag {
+    display: inline-block;
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin: 5px 3px;
+    font-size: 0.85rem;
+}
