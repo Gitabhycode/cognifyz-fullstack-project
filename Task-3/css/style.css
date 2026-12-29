@@ -270,3 +270,29 @@ section[id] {
 .internship-section p {
     color: #cbd5e1;
 }
+
+
+
+/* Contact Section */
+.contact-section {
+    background: #111827;
+}
+
+.contact-section.description {
+    align-items: center;
+    justify-content: center;
+    color: #cbd5e1;
+    margin-bottom: 1.5rem;
+}
+/* Footer section */
+
+footer {
+    background: #020617;
+    color: #94a3b8;
+    padding: 25px 0;
+    text-align: center;
+    border-top: 1px solid #1e293b;
+}
+
+
+
