@@ -259,3 +259,14 @@ section[id] {
     margin: 5px 3px;
     font-size: 0.85rem;
 }
+
+
+/* Internship Section  */
+
+.internship-section {
+    background: #0f172a;
+}
+
+.internship-section p {
+    color: #cbd5e1;
+}
