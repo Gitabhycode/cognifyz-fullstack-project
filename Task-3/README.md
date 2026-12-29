@@ -83,7 +83,6 @@ TASK-3/
 - Responsive media queries
 
 ## How to Run the Project
-
 ### Method 1: VS Code Live Server
 
 1. Open the TASK-3 folder in Visual Studio Code.
