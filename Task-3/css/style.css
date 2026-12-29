@@ -220,7 +220,7 @@ section[id] {
     box-shadow: 0 15px 35px rgba(56, 189, 248, 0.1);
 }
 
-/* project secrion */
+/* project section */
 
 .projects-section {
     background: #111827;
@@ -278,11 +278,14 @@ section[id] {
     background: #111827;
 }
 
-.contact-section.description.p {
-    align-items: center;
-    justify-content: center;
+.container-contact {
+    text-align: center;
+}
+
+.container-contact .section-description {
+    margin: 0 auto 1.5rem;
+    padding: 0 1rem;
     color: #cbd5e1;
-    margin-bottom: 1.5rem;
 }
 /* Footer section */
 
