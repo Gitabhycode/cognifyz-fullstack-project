@@ -278,7 +278,7 @@ section[id] {
     background: #111827;
 }
 
-.contact-section.description {
+.contact-section.description.p {
     align-items: center;
     justify-content: center;
     color: #cbd5e1;
@@ -296,3 +296,72 @@ footer {
 
 
 
+/* ADD RESPONSIVE */
+
+@media (max-width: 992px) {
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+
+  .profile-circle {
+        width: 200px;
+        height: 200px;
+        font-size: 4rem;
+    }
+
+    .section-padding {
+        padding: 80px 0;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-card {
+        margin-top: 40px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section h1 {
+        font-size: 1.9rem;
+    }
+
+    .profile-circle {
+        width: 160px;
+        height: 160px;
+        font-size: 3rem;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        display: inline-block;
+        margin: 5px;
+    }
+}
