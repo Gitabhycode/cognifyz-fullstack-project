@@ -58,3 +58,34 @@ p {
 .nav-link:hover {
     color: #38bdf8 !important;
 }
+
+
+/* Hero section */
+
+.hero-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #172554,
+        #1e293b
+    );
+    padding: 100px 20px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #f8fafc;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease;
+}
+
+.hero-section p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
