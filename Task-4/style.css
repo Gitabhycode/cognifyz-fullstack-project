@@ -132,3 +132,14 @@ p {
     box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
 }
 
+
+/* About section */
+
+#about {
+    background: #0f172a;
+}
+
+#about p {
+    max-width: 700px;
+    margin: 0 auto 15px;
+}
