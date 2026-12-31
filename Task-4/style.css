@@ -174,3 +174,41 @@ footer p {
         transform: translateY(0);
     }
 }
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .section-padding {
+        padding: 60px 20px;
+    }
+
+    #registrationForm {
+        padding: 25px;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    #registrationForm {
+        padding: 20px 15px;
+    }
+}
