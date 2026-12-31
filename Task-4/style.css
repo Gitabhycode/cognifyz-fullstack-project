@@ -89,3 +89,46 @@ p {
     max-width: 600px;
     margin: 0 auto 30px;
 }
+
+/* Registration Form */
+
+#registrationForm {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #334155;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+#registrationForm:hover {
+    border-color: #38bdf8;
+}
+
+#registrationForm label {
+    color: #f8fafc;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+
+.form-control {
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    padding: 14px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.form-control:focus {
+    background: #0f172a;
+    color: #fff;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+}
+
