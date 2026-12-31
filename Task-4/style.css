@@ -134,7 +134,9 @@ p {
 
 
 /* About section */
-
+#about h2{
+    color: white;
+}
 #about {
     background: #0f172a;
 }
@@ -156,4 +158,19 @@ footer {
 
 footer p {
     margin: 0;
+}
+
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
