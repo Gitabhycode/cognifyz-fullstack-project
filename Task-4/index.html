@@ -60,3 +60,121 @@
             </a>
         </div>
     </section>
+
+    
+
+      <!-- REGISTRATION SECTION -->
+    <section id="register" class="section-padding">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>Create Your Account</h2>
+                <p>Fill in your details to register.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+
+                    <form id="registrationForm" novalidate>
+
+                        <!-- Name -->
+                        <div class="mb-4">
+                            <label for="name">Full Name</label>
+
+                            <input type="text"
+                                   id="name"
+                                   class="form-control"
+                                   placeholder="Enter your full name">
+
+                            <small class="error-message" id="nameError"></small>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-4">
+                            <label for="email">Email Address</label>
+
+                            <input type="email"
+                                   id="email"
+                                   class="form-control"
+                                   placeholder="Enter your email">
+
+                            <small class="error-message" id="emailError"></small>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="mb-4">
+                            <label for="phone">Phone Number</label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   class="form-control"
+                                   placeholder="10-digit mobile number"
+                                   maxlength="10">
+
+                            <small class="error-message" id="phoneError"></small>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-4">
+                            <label for="password">Password</label>
+
+                            <input type="password"
+                                   id="password"
+                                   class="form-control"
+                                   placeholder="Create a strong password">
+
+                            <button type="button"
+                                    id="togglePassword"
+                                    class="show-password">
+                                Show Password
+                            </button>
+
+                            <div class="password-strength">
+                                <div id="strengthBar"></div>
+                            </div>
+
+                            <small id="strengthText"></small>
+
+                            <small class="error-message" id="passwordError"></small>
+                        </div>
+
+                        <!-- Confirm Password -->
+                        <div class="mb-4">
+                            <label for="confirmPassword">Confirm Password</label>
+
+                            <input type="password"
+                                   id="confirmPassword"
+                                   class="form-control"
+                                   placeholder="Confirm your password">
+
+                            <small class="error-message"
+                                   id="confirmPasswordError"></small>
+                        </div>
+
+                        <!-- Terms -->
+                        <div class="mb-4">
+                            <input type="checkbox" id="terms">
+
+                            <label for="terms">
+                                I agree to the terms and conditions.
+                            </label>
+
+                            <small class="error-message" id="termsError"></small>
+                        </div>
+
+                        <!-- Submit -->
+                        <button type="submit"
+                                class="btn btn-primary-custom w-100">
+                            Create Account
+                        </button>
+
+                        <div id="successMessage"></div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
