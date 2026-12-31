@@ -143,3 +143,17 @@ p {
     max-width: 700px;
     margin: 0 auto 15px;
 }
+
+/* footer */ 
+
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 25px 10px;
+    border-top: 1px solid #1e293b;
+}
+
+footer p {
+    margin: 0;
+}
