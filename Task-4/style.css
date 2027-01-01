@@ -39,7 +39,14 @@ p {
     margin-bottom: 32px;
 }
 
-
+#register.btn.btn-primary-custom {
+    background: #0a0a0a;
+    color: #cdcdcd;
+    border: 1px solid #38bdf8;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
 
 /*  NAVBAR */
 
@@ -75,12 +82,7 @@ p {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(
-        135deg,
-        #0f172a,
-        #172554,
-        #1e293b
-    );
+    background: #0f172a;;
     padding: 100px 20px;
 }
 
@@ -207,21 +209,6 @@ p {
 
 .profile-card p {
     margin-bottom: 10px;
-}
-
-.error-message,
-#successMessage {
-    display: block;
-    margin-top: 8px;
-}
-
-.error-message {
-    color: #f87171;
-}
-
-#successMessage {
-    color: #4ade80;
-    text-align: center;
 }
 
 /* footer */ 
